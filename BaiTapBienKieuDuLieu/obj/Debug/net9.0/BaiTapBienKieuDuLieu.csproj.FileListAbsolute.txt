@@ -1,0 +1,14 @@
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/bin/Debug/net9.0/BaiTapBienKieuDuLieu
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/bin/Debug/net9.0/BaiTapBienKieuDuLieu.deps.json
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/bin/Debug/net9.0/BaiTapBienKieuDuLieu.runtimeconfig.json
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/bin/Debug/net9.0/BaiTapBienKieuDuLieu.dll
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/bin/Debug/net9.0/BaiTapBienKieuDuLieu.pdb
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/BaiTapBienKieuDuLieu.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/BaiTapBienKieuDuLieu.AssemblyInfoInputs.cache
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/BaiTapBienKieuDuLieu.AssemblyInfo.cs
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/BaiTapBienKieuDuLieu.csproj.CoreCompileInputs.cache
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/BaiTapBienKieuDuLieu.dll
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/refint/BaiTapBienKieuDuLieu.dll
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/BaiTapBienKieuDuLieu.pdb
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/BaiTapBienKieuDuLieu.genruntimeconfig.cache
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBienKieuDuLieu/obj/Debug/net9.0/ref/BaiTapBienKieuDuLieu.dll
