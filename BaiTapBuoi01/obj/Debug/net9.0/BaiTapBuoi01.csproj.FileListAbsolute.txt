@@ -1,0 +1,15 @@
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/bin/Debug/net9.0/BaiTapBuoi01
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/bin/Debug/net9.0/BaiTapBuoi01.deps.json
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/bin/Debug/net9.0/BaiTapBuoi01.runtimeconfig.json
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/bin/Debug/net9.0/BaiTapBuoi01.dll
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/bin/Debug/net9.0/BaiTapBuoi01.pdb
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.AssemblyInfoInputs.cache
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.AssemblyInfo.cs
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.csproj.CoreCompileInputs.cache
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.sourcelink.json
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.dll
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/refint/BaiTapBuoi01.dll
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.pdb
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/BaiTapBuoi01.genruntimeconfig.cache
+/Users/mkgr3/Code/Csharp/Cyber/BaiTapBuoi01/obj/Debug/net9.0/ref/BaiTapBuoi01.dll
