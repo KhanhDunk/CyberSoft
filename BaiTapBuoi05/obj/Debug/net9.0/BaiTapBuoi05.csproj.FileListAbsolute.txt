@@ -1,0 +1,15 @@
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.GeneratedMSBuildEditorConfig.editorconfig
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.AssemblyInfoInputs.cache
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.AssemblyInfo.cs
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.csproj.CoreCompileInputs.cache
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.sourcelink.json
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\bin\Debug\net9.0\BaiTapBuoi05.exe
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\bin\Debug\net9.0\BaiTapBuoi05.deps.json
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\bin\Debug\net9.0\BaiTapBuoi05.runtimeconfig.json
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\bin\Debug\net9.0\BaiTapBuoi05.dll
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\bin\Debug\net9.0\BaiTapBuoi05.pdb
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.dll
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\refint\BaiTapBuoi05.dll
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.pdb
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\BaiTapBuoi05.genruntimeconfig.cache
+D:\CyberSoft\CyberSoft\BaiTapBuoi05\obj\Debug\net9.0\ref\BaiTapBuoi05.dll
