@@ -1,0 +1,15 @@
+D:\CyberSoft\CyberSoft\todolist\bin\Debug\net9.0\todolist.exe
+D:\CyberSoft\CyberSoft\todolist\bin\Debug\net9.0\todolist.deps.json
+D:\CyberSoft\CyberSoft\todolist\bin\Debug\net9.0\todolist.runtimeconfig.json
+D:\CyberSoft\CyberSoft\todolist\bin\Debug\net9.0\todolist.dll
+D:\CyberSoft\CyberSoft\todolist\bin\Debug\net9.0\todolist.pdb
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.GeneratedMSBuildEditorConfig.editorconfig
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.AssemblyInfoInputs.cache
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.AssemblyInfo.cs
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.csproj.CoreCompileInputs.cache
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.sourcelink.json
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.dll
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\refint\todolist.dll
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.pdb
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\todolist.genruntimeconfig.cache
+D:\CyberSoft\CyberSoft\todolist\obj\Debug\net9.0\ref\todolist.dll
