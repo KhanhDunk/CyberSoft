@@ -43,10 +43,32 @@ namespace main
                            Method.hienThiCongViec(lstToDo);
                         } ; break ; 
 
-                    default :
+                    case 3 :
+                        {
+                            Console.WriteLine($@"-----------Cập nhật công việc ------------------------------------");
+                            Method.capNhatThongTin(lstCongViec : ref lstToDo);
+                        };
+                        break ;
+                    case 4 :
+
+                        {
+                            Method.xoaCongViec(ref lstToDo); 
+                        }; break ; 
+                    case 5 :
+                        {
+                            Method.timKiemCongViecTheoTen(lstToDo); 
+                        }; break ; 
+                        case 6 :
+                        {
+                            Method.tickHoanThanhCongViec(ref lstToDo); 
+
+                        }; break ; 
+                    default:
                         {
                             Console.WriteLine($@"Có phải bạn muốn thoát ? Bấm phím 9 để thoát ");
+                            chonChucNang = Convert.ToInt32(Console.ReadLine());
                         }
+                        ; break ; 
                 }
 
 
